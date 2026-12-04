@@ -1,6 +1,6 @@
 {
   "type": "module",
   "dependencies": {
-    "skyhelper-networth": "2.11.1"
+    "skyhelper-networth": "2.12.1"
   }
 }
